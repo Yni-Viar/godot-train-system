@@ -1,4 +1,4 @@
-[gd_scene load_steps=358 format=4 uid="uid://dxx7spqhefi50"]
+[gd_scene format=4 uid="uid://dxx7spqhefi50"]
 
 [ext_resource type="Script" uid="uid://xies0jb5gk1c" path="res://Scripts/TransportSystem/TransportSystem.gd" id="1_kgqd0"]
 [ext_resource type="Texture2D" uid="uid://d1lmdmxbr72k8" path="res://Assets/Models/SubwayTrain/old/Leather033A_2K-PNG_Color.png" id="2_dfuv1"]
@@ -4578,838 +4578,732 @@ size = Vector3(3.785, 2.755, 3.565)
 [sub_resource type="BoxShape3D" id="BoxShape3D_25ex4"]
 size = Vector3(4.03732, 4.37369, 24.1266)
 
-[node name="MetrowagonAnka" type="PathFollow3D"]
+[node name="MetrowagonAnka" type="PathFollow3D" unique_id=1951718414]
 script = ExtResource("1_kgqd0")
 speed = 10.0
 move_sound = "res://Sounds/Vehicles/Train/Anka/subway-wagon_short.ogg"
 animatable_path = NodePath("Mesh")
 wagon_offset = 26.0
 
-[node name="Mesh" type="AnimatableBody3D" parent="."]
+[node name="Mesh" type="AnimatableBody3D" parent="." unique_id=1640840819]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.26309)
 sync_to_physics = false
 
-[node name="Hold_021" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_021" type="MeshInstance3D" parent="Mesh" unique_id=2045087637]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -6.19608)
 mesh = SubResource("ArrayMesh_6pweg")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh" unique_id=385912434]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -6.19608)
 shape = SubResource("ConcavePolygonShape3D_pqcxb")
 
-[node name="Hold_023" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_023" type="MeshInstance3D" parent="Mesh" unique_id=325470156]
 transform = Transform3D(2.38419e-07, -1.67744, 0, 0, 0, -1, 1, 3.99934e-07, 0, 1.07297, 0.230407, -9.8411)
 mesh = SubResource("ArrayMesh_nna1o")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_023"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_023" unique_id=663091835]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_023/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_023/StaticBody3D" unique_id=2046564845]
 shape = SubResource("ConcavePolygonShape3D_4bcka")
 
-[node name="Hold_024" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_024" type="MeshInstance3D" parent="Mesh" unique_id=1342251891]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -9.84074)
 mesh = SubResource("ArrayMesh_bjjht")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Mesh" unique_id=416157307]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -9.84074)
 shape = SubResource("ConcavePolygonShape3D_qum7d")
 
-[node name="Cube_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_001" type="MeshInstance3D" parent="Mesh" unique_id=198841647]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.0315641, -1.11513, -2.95023)
 mesh = SubResource("ArrayMesh_7gf43")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Mesh" unique_id=666599756]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.0315641, -1.11513, -2.95023)
 shape = SubResource("ConcavePolygonShape3D_8c357")
 
-[node name="Wheel_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_008" type="MeshInstance3D" parent="Mesh" unique_id=2012230985]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.774414, -2.05007, 5.25493)
 mesh = SubResource("ArrayMesh_4php4")
-skeleton = NodePath("")
 
-[node name="Wheel_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_007" type="MeshInstance3D" parent="Mesh" unique_id=1994683508]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.774414, -2.05007, 7.38677)
 mesh = SubResource("ArrayMesh_jjg3n")
-skeleton = NodePath("")
 
-[node name="Wheel_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_006" type="MeshInstance3D" parent="Mesh" unique_id=1427700586]
 transform = Transform3D(0, -1, -7.54979e-08, -1, 0, -7.54979e-08, 7.54979e-08, 7.54979e-08, -1, -0.762624, -2.05007, 7.42176)
 mesh = SubResource("ArrayMesh_30xc0")
-skeleton = NodePath("")
 
-[node name="Wheel_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_005" type="MeshInstance3D" parent="Mesh" unique_id=1738587556]
 transform = Transform3D(0, -1, -7.54979e-08, -1, 0, -7.54979e-08, 7.54979e-08, 7.54979e-08, -1, -0.762624, -2.05007, 5.25752)
 mesh = SubResource("ArrayMesh_c4lks")
-skeleton = NodePath("")
 
-[node name="Wheel_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_004" type="MeshInstance3D" parent="Mesh" unique_id=477883253]
 transform = Transform3D(0, -1, -7.54979e-08, -1, 0, -7.54979e-08, 7.54979e-08, 7.54979e-08, -1, -0.762624, -2.05007, -12.4731)
 mesh = SubResource("ArrayMesh_8o08c")
-skeleton = NodePath("")
 
-[node name="Wheel_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_003" type="MeshInstance3D" parent="Mesh" unique_id=175894182]
 transform = Transform3D(0, -1, -7.54979e-08, -1, 0, -7.54979e-08, 7.54979e-08, 7.54979e-08, -1, -0.762624, -2.05007, -9.89215)
 mesh = SubResource("ArrayMesh_xsb02")
-skeleton = NodePath("")
 
-[node name="Wheel_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_002" type="MeshInstance3D" parent="Mesh" unique_id=1763546382]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.774414, -2.05007, -12.4908)
 mesh = SubResource("ArrayMesh_e152p")
-skeleton = NodePath("")
 
-[node name="Wheel_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_001" type="MeshInstance3D" parent="Mesh" unique_id=814828637]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.774414, -2.05007, -9.88144)
 mesh = SubResource("ArrayMesh_2xkin")
-skeleton = NodePath("")
 
-[node name="Cube_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_008" type="MeshInstance3D" parent="Mesh" unique_id=940716415]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, -1.3102, -14.2216)
 mesh = SubResource("ArrayMesh_f1etb")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D5" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Mesh" unique_id=1561013470]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, -1.3102, -14.2216)
 shape = SubResource("ConcavePolygonShape3D_io1u0")
 
-[node name="Cube_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_007" type="MeshInstance3D" parent="Mesh" unique_id=1591373771]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.3102, 8.37884)
 mesh = SubResource("ArrayMesh_t0qt8")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D6" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Mesh" unique_id=824576256]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.3102, 8.37884)
 shape = SubResource("ConcavePolygonShape3D_i7oer")
 
-[node name="Bogey_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_008" type="MeshInstance3D" parent="Mesh" unique_id=866956532]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.29538, 6.23014)
 mesh = SubResource("ArrayMesh_5vidw")
-skeleton = NodePath("")
 
-[node name="Bogey_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_007" type="MeshInstance3D" parent="Mesh" unique_id=97485447]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.29538, -11.1535)
 mesh = SubResource("ArrayMesh_s0j0v")
-skeleton = NodePath("")
 
-[node name="Bogey_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_006" type="MeshInstance3D" parent="Mesh" unique_id=881268630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.43417, 6.25869)
 mesh = SubResource("ArrayMesh_da4td")
-skeleton = NodePath("")
 
-[node name="Bogey_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_005" type="MeshInstance3D" parent="Mesh" unique_id=1278944366]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.42556, 6.29708)
 mesh = SubResource("ArrayMesh_0vryt")
-skeleton = NodePath("")
 
-[node name="Bogey_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_004" type="MeshInstance3D" parent="Mesh" unique_id=1807425539]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.49035, 1.90979)
 mesh = SubResource("ArrayMesh_jd5g5")
-skeleton = NodePath("")
 
-[node name="Bogey_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_003" type="MeshInstance3D" parent="Mesh" unique_id=1827091482]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.60637, -3.73619)
 mesh = SubResource("ArrayMesh_5fv1y")
-skeleton = NodePath("")
 
-[node name="Bogey_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_002" type="MeshInstance3D" parent="Mesh" unique_id=1283969250]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.42556, -11.1307)
 mesh = SubResource("ArrayMesh_8l6hn")
-skeleton = NodePath("")
 
-[node name="Bogey_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_001" type="MeshInstance3D" parent="Mesh" unique_id=712459893]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.43417, -11.1691)
 mesh = SubResource("ArrayMesh_jkpgy")
-skeleton = NodePath("")
 
-[node name="Bogey" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey" type="MeshInstance3D" parent="Mesh" unique_id=178410152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.57296, 3.03796)
 mesh = SubResource("ArrayMesh_lbbgt")
-skeleton = NodePath("")
 
-[node name="Cube_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_002" type="MeshInstance3D" parent="Mesh" unique_id=1829664675]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.967595, -0.254761, -14.3669)
 mesh = SubResource("ArrayMesh_t5paj")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D7" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="Mesh" unique_id=2072731943]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.967595, -0.254761, -14.3669)
 shape = SubResource("ConcavePolygonShape3D_n5goj")
 
-[node name="Cube_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_003" type="MeshInstance3D" parent="Mesh" unique_id=431849015]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.823259, 0.457252, -14.3649)
 mesh = SubResource("ArrayMesh_oplke")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D8" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="Mesh" unique_id=1878797387]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.823259, 0.457252, -14.3649)
 shape = SubResource("ConcavePolygonShape3D_8bhoq")
 
-[node name="Cylinder" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder" type="MeshInstance3D" parent="Mesh" unique_id=2033654352]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82352, 0.455133, -14.3652)
 mesh = SubResource("ArrayMesh_0btlf")
-skeleton = NodePath("")
 
-[node name="Cylinder_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_001" type="MeshInstance3D" parent="Mesh" unique_id=433431980]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.09073, 0.455133, -14.4425)
 mesh = SubResource("ArrayMesh_047k5")
-skeleton = NodePath("")
 
-[node name="Cylinder_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_002" type="MeshInstance3D" parent="Mesh" unique_id=1492368605]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.09073, 0.455133, -14.2826)
 mesh = SubResource("ArrayMesh_sta5q")
-skeleton = NodePath("")
 
-[node name="Cube_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_004" type="MeshInstance3D" parent="Mesh" unique_id=499985286]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1.08979, 0.456221, -14.3642)
 mesh = SubResource("ArrayMesh_de4oa")
-skeleton = NodePath("")
 
-[node name="Door" type="MeshInstance3D" parent="Mesh"]
+[node name="Door" type="MeshInstance3D" parent="Mesh" unique_id=2121997383]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0, 1.01619)
 mesh = SubResource("ArrayMesh_o1wym")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door" unique_id=1720143448]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door/StaticBody3D" unique_id=1368064627]
 shape = SubResource("ConcavePolygonShape3D_b560d")
 
-[node name="Door_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_001" type="MeshInstance3D" parent="Mesh" unique_id=838324763]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0, 0.0924119)
 mesh = SubResource("ArrayMesh_u1mpq")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_001"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_001" unique_id=446987306]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_001/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_001/StaticBody3D" unique_id=1753946713]
 shape = SubResource("ConcavePolygonShape3D_g1vgh")
 
-[node name="Door_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_002" type="MeshInstance3D" parent="Mesh" unique_id=802459880]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, 5.91281)
 mesh = SubResource("ArrayMesh_5c3jh")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_002"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_002" unique_id=1030422207]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_002/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_002/StaticBody3D" unique_id=412124841]
 shape = SubResource("ConcavePolygonShape3D_lvg2x")
 
-[node name="Door_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_003" type="MeshInstance3D" parent="Mesh" unique_id=876113345]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, 6.83659)
 mesh = SubResource("ArrayMesh_vffdj")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_003"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_003" unique_id=84367066]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_003/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_003/StaticBody3D" unique_id=649356367]
 shape = SubResource("ConcavePolygonShape3D_u6nte")
 
-[node name="Door_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_004" type="MeshInstance3D" parent="Mesh" unique_id=1553962964]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, -4.62222)
 mesh = SubResource("ArrayMesh_aesdw")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_004"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_004" unique_id=1291721880]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_004/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_004/StaticBody3D" unique_id=166985443]
 shape = SubResource("ConcavePolygonShape3D_df8i8")
 
-[node name="Door_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_005" type="MeshInstance3D" parent="Mesh" unique_id=1775899713]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, -5.546)
 mesh = SubResource("ArrayMesh_boo1g")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_005"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_005" unique_id=568728138]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_005/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_005/StaticBody3D" unique_id=1177323625]
 shape = SubResource("ConcavePolygonShape3D_dlesk")
 
-[node name="Door_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_006" type="MeshInstance3D" parent="Mesh" unique_id=336160093]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, -11.3706)
 mesh = SubResource("ArrayMesh_cxwwm")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_006"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_006" unique_id=1678307167]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_006/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_006/StaticBody3D" unique_id=2012354355]
 shape = SubResource("ConcavePolygonShape3D_8o8mv")
 
-[node name="Door_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_007" type="MeshInstance3D" parent="Mesh" unique_id=1202113233]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, -10.4468)
 mesh = SubResource("ArrayMesh_k08kg")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_007"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_007" unique_id=688161144]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_007/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_007/StaticBody3D" unique_id=802068941]
 shape = SubResource("ConcavePolygonShape3D_8iyu8")
 
-[node name="Door_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_008" type="MeshInstance3D" parent="Mesh" unique_id=2136995322]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87108, 0.013609, -11.2918)
 mesh = SubResource("ArrayMesh_b3qdx")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_008"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_008" unique_id=755219110]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_008/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_008/StaticBody3D" unique_id=1912457604]
 shape = SubResource("ConcavePolygonShape3D_x7vfc")
 
-[node name="Door_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_009" type="MeshInstance3D" parent="Mesh" unique_id=1374895028]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87107, 0.013609, -10.368)
 mesh = SubResource("ArrayMesh_n8rmf")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_009"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_009" unique_id=47560888]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_009/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_009/StaticBody3D" unique_id=116551416]
 shape = SubResource("ConcavePolygonShape3D_vyx8g")
 
-[node name="Door_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_010" type="MeshInstance3D" parent="Mesh" unique_id=832439554]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87107, 0.013609, -4.52653)
 mesh = SubResource("ArrayMesh_vjaa4")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_010"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_010" unique_id=2097213315]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_010/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_010/StaticBody3D" unique_id=1941748160]
 shape = SubResource("ConcavePolygonShape3D_e6hui")
 
-[node name="Door_011" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_011" type="MeshInstance3D" parent="Mesh" unique_id=239480688]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87108, 0.013609, -5.45031)
 mesh = SubResource("ArrayMesh_75u52")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_011"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_011" unique_id=2107867328]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_011/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_011/StaticBody3D" unique_id=1612231495]
 shape = SubResource("ConcavePolygonShape3D_d4rg8")
 
-[node name="Door_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_012" type="MeshInstance3D" parent="Mesh" unique_id=1938782020]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87108, 0.013609, 0.186741)
 mesh = SubResource("ArrayMesh_qr86i")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_012"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_012" unique_id=1457255370]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_012/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_012/StaticBody3D" unique_id=12917062]
 shape = SubResource("ConcavePolygonShape3D_ijfoc")
 
-[node name="Door_013" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_013" type="MeshInstance3D" parent="Mesh" unique_id=1955190907]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87107, 0.013609, 1.11052)
 mesh = SubResource("ArrayMesh_w3t0u")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_013"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_013" unique_id=2101666628]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_013/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_013/StaticBody3D" unique_id=969158207]
 shape = SubResource("ConcavePolygonShape3D_8bn0a")
 
-[node name="Door_014" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_014" type="MeshInstance3D" parent="Mesh" unique_id=373243297]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87107, 0.013609, 6.87424)
 mesh = SubResource("ArrayMesh_kmrhf")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_014"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_014" unique_id=1919259399]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_014/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_014/StaticBody3D" unique_id=1644922838]
 shape = SubResource("ConcavePolygonShape3D_647kr")
 
-[node name="Door_015" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_015" type="MeshInstance3D" parent="Mesh" unique_id=917661434]
 transform = Transform3D(-1, -7.54979e-08, -7.54979e-08, 7.54979e-08, 0, -1, 7.54979e-08, -1, 0, -1.87108, 0.013609, 5.95046)
 mesh = SubResource("ArrayMesh_kufs2")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_015"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Door_015" unique_id=1080736862]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_015/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Door_015/StaticBody3D" unique_id=957925865]
 shape = SubResource("ConcavePolygonShape3D_sf410")
 
-[node name="Door_016" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_016" type="MeshInstance3D" parent="Mesh" unique_id=51646521]
 transform = Transform3D(1.19209e-07, -1, -5.96046e-08, -5.96046e-08, 0, -1, 1, 1.78814e-07, -1.19209e-07, 0.0586325, -0.0052924, 8.6819)
 mesh = SubResource("ArrayMesh_6uhch")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D9" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="Mesh" unique_id=726871538]
 transform = Transform3D(1.19209e-07, -1, -5.96046e-08, -5.96046e-08, 0, -1, 1, 1.78814e-07, -1.19209e-07, 0.0586325, -0.0052924, 8.6819)
 shape = SubResource("ConcavePolygonShape3D_wp1om")
 
-[node name="Door_017" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_017" type="MeshInstance3D" parent="Mesh" unique_id=745565166]
 transform = Transform3D(0, 1, 5.96046e-08, -5.96046e-08, 0, -1, -1, 5.96046e-08, 0, -0.0673771, -0.0052924, -14.5897)
 mesh = SubResource("ArrayMesh_glg7c")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D10" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="Mesh" unique_id=875256885]
 transform = Transform3D(0, 1, 5.96046e-08, -5.96046e-08, 0, -1, -1, 5.96046e-08, 0, -0.0673771, -0.0052924, -14.5897)
 shape = SubResource("ConcavePolygonShape3D_p6ued")
 
-[node name="Door_018" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_018" type="MeshInstance3D" parent="Mesh" unique_id=616082935]
 transform = Transform3D(0, 1, 5.96046e-08, -5.96046e-08, 0, -1, -1, 5.96046e-08, 0, -0.0673771, -0.0052924, -12.7517)
 mesh = SubResource("ArrayMesh_mtt67")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D11" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="Mesh" unique_id=1050404853]
 transform = Transform3D(0, 1, 5.96046e-08, -5.96046e-08, 0, -1, -1, 5.96046e-08, 0, -0.0673771, -0.0052924, -12.7517)
 shape = SubResource("ConcavePolygonShape3D_rrivu")
 
-[node name="Door_019" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_019" type="MeshInstance3D" parent="Mesh" unique_id=998004742]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, -13.6317)
 mesh = SubResource("ArrayMesh_82v1q")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D12" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="Mesh" unique_id=711128926]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.88938, 0.013609, -13.6317)
 shape = SubResource("ConcavePolygonShape3D_fubk6")
 
-[node name="Door_020" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_020" type="MeshInstance3D" parent="Mesh" unique_id=93177177]
 transform = Transform3D(-1, -4.37114e-08, -4.37114e-08, 4.37114e-08, 0, -1, 4.37114e-08, -1, 0, -1.81347, 0.013609, -13.5466)
 mesh = SubResource("ArrayMesh_jan5o")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D13" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="Mesh" unique_id=485244306]
 transform = Transform3D(-1, -4.37114e-08, -4.37114e-08, 4.37114e-08, 0, -1, 4.37114e-08, -1, 0, -1.81347, 0.013609, -13.5466)
 shape = SubResource("ConcavePolygonShape3D_aagd3")
 
-[node name="Cylinder_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_003" type="MeshInstance3D" parent="Mesh" unique_id=59502958]
 transform = Transform3D(1, 0, 0, 0, 0.010031, 0.99995, 0, -0.99995, 0.010031, -1.13796, -0.358004, -14.6643)
 mesh = SubResource("ArrayMesh_kq732")
-skeleton = NodePath("")
 
-[node name="Cylinder_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_004" type="MeshInstance3D" parent="Mesh" unique_id=1273199938]
 transform = Transform3D(1, 0, 0, 0, 0.010031, 0.99995, 0, -0.99995, 0.010031, 1.14121, -0.358004, -14.6643)
 mesh = SubResource("ArrayMesh_44naq")
-skeleton = NodePath("")
 
-[node name="Sphere" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere" type="MeshInstance3D" parent="Mesh" unique_id=939281348]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.13777, -0.353295, -14.6226)
 mesh = SubResource("ArrayMesh_gqxel")
-skeleton = NodePath("")
 
-[node name="Sphere_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_001" type="MeshInstance3D" parent="Mesh" unique_id=671088201]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13905, -0.360557, -14.6226)
 mesh = SubResource("ArrayMesh_snsda")
-skeleton = NodePath("")
 
-[node name="Cylinder_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_005" type="MeshInstance3D" parent="Mesh" unique_id=1488943481]
 transform = Transform3D(0.474029, 0, 0, 0, 0.00475498, 0.474005, 0, -0.474005, 0.00475498, -0.970936, 2.22891, -14.6643)
 mesh = SubResource("ArrayMesh_byg3e")
-skeleton = NodePath("")
 
-[node name="Cylinder_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_006" type="MeshInstance3D" parent="Mesh" unique_id=1750661671]
 transform = Transform3D(0.474029, 0, 0, 0, 0.00475498, 0.474005, 0, -0.474005, 0.00475498, 0.979784, 2.22891, -14.6643)
 mesh = SubResource("ArrayMesh_r2v5e")
-skeleton = NodePath("")
 
-[node name="Sphere_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_003" type="MeshInstance3D" parent="Mesh" unique_id=1081764556]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.964341, 2.2204, -14.6368)
 mesh = SubResource("ArrayMesh_6j1qu")
-skeleton = NodePath("")
 
-[node name="Sphere_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_002" type="MeshInstance3D" parent="Mesh" unique_id=1506009582]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.998823, 2.2204, -14.6368)
 mesh = SubResource("ArrayMesh_bb0yr")
-skeleton = NodePath("")
 
-[node name="Cube_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_005" type="MeshInstance3D" parent="Mesh" unique_id=1125903993]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.34253, 0.296132, -14.4706)
 mesh = SubResource("ArrayMesh_yb7i7")
-skeleton = NodePath("")
 
-[node name="Cube_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_006" type="MeshInstance3D" parent="Mesh" unique_id=1937916503]
 transform = Transform3D(-0.0410854, 0.997406, 0, -0.699831, -0.0585552, 0, 0, 0, 1, 1.35004, 0.374194, -14.4577)
 mesh = SubResource("ArrayMesh_ewmuv")
-skeleton = NodePath("")
 
-[node name="Cube_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_009" type="MeshInstance3D" parent="Mesh" unique_id=436547722]
 transform = Transform3D(-0.0410854, 0.997406, 0, -0.699831, -0.0585552, 0, 0, 0, 1, 1.49866, 0.374194, -14.4577)
 mesh = SubResource("ArrayMesh_xksmy")
-skeleton = NodePath("")
 
-[node name="Cube_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_010" type="MeshInstance3D" parent="Mesh" unique_id=1728601465]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.49116, 0.296132, -14.4706)
 mesh = SubResource("ArrayMesh_3wsg7")
-skeleton = NodePath("")
 
-[node name="Hold_022" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_022" type="MeshInstance3D" parent="Mesh" unique_id=707724430]
 transform = Transform3D(2.38419e-07, -1.67744, 0, 0, 0, -1, 1, 3.99934e-07, 0, 1.07297, 0.230407, -6.19954)
 mesh = SubResource("ArrayMesh_tkmil")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_022"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_022" unique_id=1990695629]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_022/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_022/StaticBody3D" unique_id=1846151656]
 shape = SubResource("ConcavePolygonShape3D_b0sh8")
 
-[node name="Seat_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_006" type="MeshInstance3D" parent="Mesh" unique_id=2135562069]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.21648, -0.406479, -8.1052)
 mesh = SubResource("ArrayMesh_phlaq")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D14" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="Mesh" unique_id=1642060515]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.21648, -0.406479, -8.1052)
 shape = SubResource("ConcavePolygonShape3D_yuqd7")
 
-[node name="Seat_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_007" type="MeshInstance3D" parent="Mesh" unique_id=2115947008]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.28532, -0.444561, -8.01083)
 mesh = SubResource("ArrayMesh_kh8ln")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D15" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="Mesh" unique_id=328482421]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.28532, -0.444561, -8.01083)
 shape = SubResource("ConcavePolygonShape3D_i86rr")
 
-[node name="Hold_014" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_014" type="MeshInstance3D" parent="Mesh" unique_id=1569804989]
 transform = Transform3D(2.38419e-07, -1.67744, 0, 0, 0, -1, 1, 3.99934e-07, 0, 1.07297, 0.230407, -9.8411)
 mesh = SubResource("ArrayMesh_ellhp")
-skeleton = NodePath("")
 
-[node name="Seat_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_008" type="MeshInstance3D" parent="Mesh" unique_id=1141987703]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.21648, -0.406479, -2.31037)
 mesh = SubResource("ArrayMesh_polkj")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D16" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D16" type="CollisionShape3D" parent="Mesh" unique_id=833420140]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.21648, -0.406479, -2.31037)
 shape = SubResource("ConcavePolygonShape3D_d2bdf")
 
-[node name="Seat_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_009" type="MeshInstance3D" parent="Mesh" unique_id=366913960]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.28532, -0.444561, -2.21599)
 mesh = SubResource("ArrayMesh_hwuaj")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D17" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D17" type="CollisionShape3D" parent="Mesh" unique_id=1862094373]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.28532, -0.444561, -2.21599)
 shape = SubResource("ConcavePolygonShape3D_dniic")
 
-[node name="Hold_015" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_015" type="MeshInstance3D" parent="Mesh" unique_id=2005322706]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -4.0459)
 mesh = SubResource("ArrayMesh_kkn7g")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D18" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D18" type="CollisionShape3D" parent="Mesh" unique_id=1536670929]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -4.0459)
 shape = SubResource("ConcavePolygonShape3D_ni8ku")
 
-[node name="Hold_016" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_016" type="MeshInstance3D" parent="Mesh" unique_id=1562900813]
 transform = Transform3D(2.38419e-07, -1.67744, 0, 0, 0, -1, 1, 3.99934e-07, 0, 1.07297, 0.230407, -4.04627)
 mesh = SubResource("ArrayMesh_oid3d")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_016"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_016" unique_id=1855711293]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_016/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_016/StaticBody3D" unique_id=2113794356]
 shape = SubResource("ConcavePolygonShape3D_acqbh")
 
-[node name="Hold_017" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_017" type="MeshInstance3D" parent="Mesh" unique_id=908168898]
 transform = Transform3D(2.38419e-07, -1.67744, 0, 0, 0, -1, 1, 3.99934e-07, 0, 1.07297, 0.230407, -0.404703)
 mesh = SubResource("ArrayMesh_p8fj5")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_017"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_017" unique_id=1095632310]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_017/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_017/StaticBody3D" unique_id=1378774578]
 shape = SubResource("ConcavePolygonShape3D_svutt")
 
-[node name="Hold_018" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_018" type="MeshInstance3D" parent="Mesh" unique_id=1601406683]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -0.40125)
 mesh = SubResource("ArrayMesh_wfbr3")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D19" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D19" type="CollisionShape3D" parent="Mesh" unique_id=595021405]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, -0.40125)
 shape = SubResource("ConcavePolygonShape3D_hbubm")
 
-[node name="Seat_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_012" type="MeshInstance3D" parent="Mesh" unique_id=70492532]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.28532, -0.444561, 3.50645)
 mesh = SubResource("ArrayMesh_lgpgh")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D20" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D20" type="CollisionShape3D" parent="Mesh" unique_id=628819869]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.28532, -0.444561, 3.50645)
 shape = SubResource("ConcavePolygonShape3D_ax41w")
 
-[node name="Seat_013" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_013" type="MeshInstance3D" parent="Mesh" unique_id=422945579]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.21648, -0.406479, 3.41207)
 mesh = SubResource("ArrayMesh_6c88i")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D21" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D21" type="CollisionShape3D" parent="Mesh" unique_id=289924117]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 1.21648, -0.406479, 3.41207)
 shape = SubResource("ConcavePolygonShape3D_i176v")
 
-[node name="Hold_019" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_019" type="MeshInstance3D" parent="Mesh" unique_id=139128416]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, 5.32119)
 mesh = SubResource("ArrayMesh_8t2a3")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D22" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D22" type="CollisionShape3D" parent="Mesh" unique_id=1619332669]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, 5.32119)
 shape = SubResource("ConcavePolygonShape3D_2wqi4")
 
-[node name="Hold_020" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_020" type="MeshInstance3D" parent="Mesh" unique_id=331459002]
 transform = Transform3D(2.38419e-07, -1.67744, 0, 0, 0, -1, 1, 3.99934e-07, 0, 1.07297, 0.230407, 5.31774)
 mesh = SubResource("ArrayMesh_iyvrg")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_020"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_020" unique_id=194080201]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_020/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_020/StaticBody3D" unique_id=1896016366]
 shape = SubResource("ConcavePolygonShape3D_dlctg")
 
-[node name="Hold_025" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_025" type="MeshInstance3D" parent="Mesh" unique_id=986081599]
 transform = Transform3D(2.38419e-07, -1.67744, 0, 0, 0, -1, 1, 3.99934e-07, 0, 1.07297, 0.230407, 1.67617)
 mesh = SubResource("ArrayMesh_hjdfs")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_025"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_025" unique_id=1363697713]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_025/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_025/StaticBody3D" unique_id=811453327]
 shape = SubResource("ConcavePolygonShape3D_ptd0j")
 
-[node name="Hold_026" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_026" type="MeshInstance3D" parent="Mesh" unique_id=1431257185]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, 1.67653)
 mesh = SubResource("ArrayMesh_gteuy")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D23" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D23" type="CollisionShape3D" parent="Mesh" unique_id=899086849]
 transform = Transform3D(3.57628e-07, 0, -1, 0, 1, 0, 1, 0, 3.57628e-07, 0.853362, 0.922949, 1.67653)
 shape = SubResource("ConcavePolygonShape3D_l6ync")
 
-[node name="Seat_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_001" type="MeshInstance3D" parent="Mesh" unique_id=1439193189]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.12673, -0.406479, -7.8803)
 mesh = SubResource("ArrayMesh_a38a2")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D24" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D24" type="CollisionShape3D" parent="Mesh" unique_id=1169478152]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.12673, -0.406479, -7.8803)
 shape = SubResource("ConcavePolygonShape3D_vcvxr")
 
-[node name="Seat_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_002" type="MeshInstance3D" parent="Mesh" unique_id=2073759525]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.19557, -0.444561, -7.97467)
 mesh = SubResource("ArrayMesh_il8wf")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D25" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D25" type="CollisionShape3D" parent="Mesh" unique_id=18262437]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.19557, -0.444561, -7.97467)
 shape = SubResource("ConcavePolygonShape3D_o5xap")
 
-[node name="Seat_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_003" type="MeshInstance3D" parent="Mesh" unique_id=363843659]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.12673, -0.406479, 3.63698)
 mesh = SubResource("ArrayMesh_2h6gl")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D26" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D26" type="CollisionShape3D" parent="Mesh" unique_id=1682217570]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.12673, -0.406479, 3.63698)
 shape = SubResource("ConcavePolygonShape3D_2qh2n")
 
-[node name="Seat_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_004" type="MeshInstance3D" parent="Mesh" unique_id=627635891]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.19557, -0.444561, 3.5426)
 mesh = SubResource("ArrayMesh_hein8")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D27" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D27" type="CollisionShape3D" parent="Mesh" unique_id=1515718693]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.19557, -0.444561, 3.5426)
 shape = SubResource("ConcavePolygonShape3D_lesut")
 
-[node name="Seat_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_005" type="MeshInstance3D" parent="Mesh" unique_id=323006554]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.19557, -0.444561, -2.25223)
 mesh = SubResource("ArrayMesh_871si")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D28" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D28" type="CollisionShape3D" parent="Mesh" unique_id=601014718]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.19557, -0.444561, -2.25223)
 shape = SubResource("ConcavePolygonShape3D_4m1rd")
 
-[node name="Seat_014" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_014" type="MeshInstance3D" parent="Mesh" unique_id=1416543502]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.12673, -0.406479, -2.15786)
 mesh = SubResource("ArrayMesh_mj71l")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D29" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D29" type="CollisionShape3D" parent="Mesh" unique_id=1310805248]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.12673, -0.406479, -2.15786)
 shape = SubResource("ConcavePolygonShape3D_hfxn2")
 
-[node name="Hold_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_001" type="MeshInstance3D" parent="Mesh" unique_id=2008060032]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763618, 0.922949, -6.14476)
 mesh = SubResource("ArrayMesh_ypb2m")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D30" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D30" type="CollisionShape3D" parent="Mesh" unique_id=168241483]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763618, 0.922949, -6.14476)
 shape = SubResource("ConcavePolygonShape3D_1r3dv")
 
-[node name="Hold_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_002" type="MeshInstance3D" parent="Mesh" unique_id=735394502]
 transform = Transform3D(0, 1.67744, 0, 0, 0, -1, -1, 0, 0, -0.983225, 0.230407, -6.14439)
 mesh = SubResource("ArrayMesh_jkdi5")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_002"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_002" unique_id=1858120400]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_002/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_002/StaticBody3D" unique_id=1424404242]
 shape = SubResource("ConcavePolygonShape3D_nc57k")
 
-[node name="Hold_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_003" type="MeshInstance3D" parent="Mesh" unique_id=389748907]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763617, 0.922949, 5.37252)
 mesh = SubResource("ArrayMesh_xgp7c")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D31" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D31" type="CollisionShape3D" parent="Mesh" unique_id=1583312059]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763617, 0.922949, 5.37252)
 shape = SubResource("ConcavePolygonShape3D_ssw2s")
 
-[node name="Hold_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_004" type="MeshInstance3D" parent="Mesh" unique_id=2083598249]
 transform = Transform3D(0, 1.67744, 0, 0, 0, -1, -1, 0, 0, -0.983223, 0.230407, 5.37288)
 mesh = SubResource("ArrayMesh_ap763")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_004"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_004" unique_id=1743054628]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_004/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_004/StaticBody3D" unique_id=309353961]
 shape = SubResource("ConcavePolygonShape3D_2mggn")
 
-[node name="Hold_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_005" type="MeshInstance3D" parent="Mesh" unique_id=477478289]
 transform = Transform3D(0, 1.67744, 0, 0, 0, -1, -1, 0, 0, -0.983224, 0.230407, 1.73131)
 mesh = SubResource("ArrayMesh_dwf05")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_005"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_005" unique_id=54244528]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_005/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_005/StaticBody3D" unique_id=863199713]
 shape = SubResource("ConcavePolygonShape3D_rp3bf")
 
-[node name="Hold_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_006" type="MeshInstance3D" parent="Mesh" unique_id=1690978559]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763617, 0.922949, 1.72786)
 mesh = SubResource("ArrayMesh_8v2pl")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_006"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_006" unique_id=1212511484]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_006/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_006/StaticBody3D" unique_id=2132087388]
 shape = SubResource("ConcavePolygonShape3D_j1ina")
 
-[node name="Hold_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_007" type="MeshInstance3D" parent="Mesh" unique_id=954059525]
 transform = Transform3D(0, 1.67744, 0, 0, 0, -1, -1, 0, 0, -0.983225, 0.230407, -9.78596)
 mesh = SubResource("ArrayMesh_s0upi")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_007"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_007" unique_id=1300138235]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_007/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_007/StaticBody3D" unique_id=945117918]
 shape = SubResource("ConcavePolygonShape3D_sfk45")
 
-[node name="Hold_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_008" type="MeshInstance3D" parent="Mesh" unique_id=880110085]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763618, 0.922949, -9.78941)
 mesh = SubResource("ArrayMesh_fufq4")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D32" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D32" type="CollisionShape3D" parent="Mesh" unique_id=556887069]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763618, 0.922949, -9.78941)
 shape = SubResource("ConcavePolygonShape3D_h8vwo")
 
-[node name="Hold_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_009" type="MeshInstance3D" parent="Mesh" unique_id=1530552919]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763618, 0.922949, -4.06697)
 mesh = SubResource("ArrayMesh_jb8f2")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D33" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D33" type="CollisionShape3D" parent="Mesh" unique_id=1679989678]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763618, 0.922949, -4.06697)
 shape = SubResource("ConcavePolygonShape3D_m6dg7")
 
-[node name="Hold_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_010" type="MeshInstance3D" parent="Mesh" unique_id=1891095944]
 transform = Transform3D(0, 1.67744, 0, 0, 0, -1, -1, 0, 0, -0.983224, 0.230407, -4.06352)
 mesh = SubResource("ArrayMesh_ytmlh")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_010"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_010" unique_id=1631909331]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_010/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_010/StaticBody3D" unique_id=1456848169]
 shape = SubResource("ConcavePolygonShape3D_4dab8")
 
-[node name="Hold_011" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_011" type="MeshInstance3D" parent="Mesh" unique_id=1733510819]
 transform = Transform3D(0, 1.67744, 0, 0, 0, -1, -1, 0, 0, -0.983224, 0.230407, -0.421951)
 mesh = SubResource("ArrayMesh_133cd")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_011"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Mesh/Hold_011" unique_id=1045298254]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_011/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh/Hold_011/StaticBody3D" unique_id=140444400]
 shape = SubResource("ConcavePolygonShape3D_mwdqp")
 
-[node name="Hold_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_012" type="MeshInstance3D" parent="Mesh" unique_id=345614192]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763617, 0.922949, -0.422317)
 mesh = SubResource("ArrayMesh_oqxrk")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D34" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D34" type="CollisionShape3D" parent="Mesh" unique_id=1832859766]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763617, 0.922949, -0.422317)
 shape = SubResource("ConcavePolygonShape3D_01ska")
 
-[node name="Sphere_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_005" type="MeshInstance3D" parent="Mesh" unique_id=1903943299]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, 0.522417)
 mesh = SubResource("ArrayMesh_wqldx")
-skeleton = NodePath("")
 
-[node name="Sphere_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_006" type="MeshInstance3D" parent="Mesh" unique_id=1865359784]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, -2.20158)
 mesh = SubResource("ArrayMesh_v6tlv")
-skeleton = NodePath("")
 
-[node name="Sphere_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_007" type="MeshInstance3D" parent="Mesh" unique_id=913889130]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, -5.00397)
 mesh = SubResource("ArrayMesh_rl7ul")
-skeleton = NodePath("")
 
-[node name="Sphere_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_008" type="MeshInstance3D" parent="Mesh" unique_id=1832946166]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, -8.00233)
 mesh = SubResource("ArrayMesh_cdwm8")
-skeleton = NodePath("")
 
-[node name="Sphere_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_009" type="MeshInstance3D" parent="Mesh" unique_id=1228847502]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, -11.6347)
 mesh = SubResource("ArrayMesh_mg1xa")
-skeleton = NodePath("")
 
-[node name="Sphere_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_010" type="MeshInstance3D" parent="Mesh" unique_id=628155538]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, 3.4347)
 mesh = SubResource("ArrayMesh_5opgd")
-skeleton = NodePath("")
 
-[node name="Sphere_011" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_011" type="MeshInstance3D" parent="Mesh" unique_id=1817155973]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, 6.68563)
 mesh = SubResource("ArrayMesh_nrmcd")
-skeleton = NodePath("")
 
-[node name="Sphere_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_012" type="MeshInstance3D" parent="Mesh" unique_id=2045508945]
 transform = Transform3D(1, 0, 0, 0, -1, 1.50996e-07, 0, -1.50996e-07, -1, 0, 2.66045, -13.6681)
 mesh = SubResource("ArrayMesh_c2qut")
-skeleton = NodePath("")
 
-[node name="MetrowagonA_wagon" type="MeshInstance3D" parent="Mesh"]
+[node name="MetrowagonA_wagon" type="MeshInstance3D" parent="Mesh" unique_id=657655294]
 transform = Transform3D(0, 5.96046e-08, 1, -1, 0, 5.96046e-08, -5.96046e-08, -1, 0, 0.0422592, 0.482076, -15.1964)
 mesh = SubResource("ArrayMesh_ihego")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Mesh" unique_id=2048573480]
 transform = Transform3D(0, 5.96046e-08, 1, -1, 0, 5.96046e-08, -5.96046e-08, -1, 0, 0.0422592, 0.482076, -15.1964)
 shape = SubResource("ConcavePolygonShape3D_vcils")
 
-[node name="Cube" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube" type="MeshInstance3D" parent="Mesh" unique_id=1918323113]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.0422592, 0.482076, -15.1964)
 mesh = SubResource("ArrayMesh_ymfsa")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D36" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D36" type="CollisionShape3D" parent="Mesh" unique_id=381331285]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.0422592, 0.482076, -15.1964)
 shape = SubResource("ConcavePolygonShape3D_5grpi")
 
-[node name="LightSystemOmni" type="OmniLight3D" parent="Mesh"]
+[node name="LightSystemOmni" type="OmniLight3D" parent="Mesh" unique_id=1989392831]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08535, 0.515151)
 light_color = Color(0.892514, 0.669456, 0.465881, 1)
 distance_fade_enabled = true
 
-[node name="LightSystemSpot" type="SpotLight3D" parent="Mesh"]
+[node name="LightSystemSpot" type="SpotLight3D" parent="Mesh" unique_id=1507919262]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.12978, -0.349201, -14.6723)
 light_color = Color(0.935032, 0.764227, 0.613238, 1)
 light_energy = 2.0
@@ -5417,7 +5311,7 @@ distance_fade_enabled = true
 spot_range = 14.229
 spot_angle = 82.6572
 
-[node name="LightSystemSpot2" type="SpotLight3D" parent="Mesh"]
+[node name="LightSystemSpot2" type="SpotLight3D" parent="Mesh" unique_id=1740077463]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13554, -0.349201, -14.6723)
 light_color = Color(0.935032, 0.764227, 0.613238, 1)
 light_energy = 2.0
@@ -5425,54 +5319,52 @@ distance_fade_enabled = true
 spot_range = 14.229
 spot_angle = 82.6572
 
-[node name="LightSystemOmni3" type="OmniLight3D" parent="Mesh"]
+[node name="LightSystemOmni3" type="OmniLight3D" parent="Mesh" unique_id=1921410817]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08535, -5.11744)
 light_color = Color(0.892514, 0.669456, 0.465881, 1)
 distance_fade_enabled = true
 
-[node name="LightSystemOmni4" type="OmniLight3D" parent="Mesh"]
+[node name="LightSystemOmni4" type="OmniLight3D" parent="Mesh" unique_id=1291986696]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08535, -11.2651)
 light_color = Color(0.892514, 0.669456, 0.465881, 1)
 distance_fade_enabled = true
 
-[node name="LightSystemOmni2" type="OmniLight3D" parent="Mesh"]
+[node name="LightSystemOmni2" type="OmniLight3D" parent="Mesh" unique_id=1334301761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08535, 6.59046)
 light_color = Color(0.892514, 0.669456, 0.465881, 1)
 distance_fade_enabled = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_5fq82")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=364940994]
+libraries/ = SubResource("AnimationLibrary_5fq82")
 
-[node name="StationTrigger" type="Area3D" parent="."]
+[node name="StationTrigger" type="Area3D" parent="." unique_id=524990175]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.246152, 0.894281, -11.117)
 collision_layer = 3
 collision_mask = 3
 script = ExtResource("25_5pkxl")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StationTrigger"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StationTrigger" unique_id=322499203]
 shape = SubResource("BoxShape3D_ntmv0")
 
-[node name="TrainDetect" type="Area3D" parent="."]
+[node name="TrainDetect" type="Area3D" parent="." unique_id=320807857]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.808905, -13.0427)
 collision_layer = 3
 collision_mask = 3
 script = ExtResource("26_5d5pd")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="TrainDetect"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TrainDetect" unique_id=607051839]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, -0.29001, -0.7606)
 shape = SubResource("BoxShape3D_5d5pd")
 
-[node name="Move" type="AudioStreamPlayer3D" parent="."]
+[node name="Move" type="AudioStreamPlayer3D" parent="." unique_id=2040650973]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.71117, -0.461509)
 max_distance = 64.0
 
-[node name="PlayerArea" type="Area3D" parent="."]
+[node name="PlayerArea" type="Area3D" parent="." unique_id=241757488]
 collision_layer = 3
 collision_mask = 3
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerArea"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PlayerArea" unique_id=827113630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0357806, 0.689975, 0.0447657)
 shape = SubResource("BoxShape3D_25ex4")
 

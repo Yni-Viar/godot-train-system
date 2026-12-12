@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://cu440emlhve1m"]
+[gd_scene format=3 uid="uid://cu440emlhve1m"]
 
 [ext_resource type="Script" uid="uid://dy2vaccsr1t87" path="res://FPSController/PlayerScript.gd" id="1_rticr"]
 
@@ -32,52 +32,50 @@ _data = {
 &"Walk": SubResource("Animation_i7x7w")
 }
 
-[node name="Player" type="CharacterBody3D" groups=["Players"]]
+[node name="Player" type="CharacterBody3D" unique_id=735841907 groups=["Players"]]
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_rticr")
 
-[node name="PlayerModel" type="Node3D" parent="."]
+[node name="PlayerModel" type="Node3D" parent="." unique_id=17631919]
 
-[node name="PlayerHead" type="Node3D" parent="."]
+[node name="PlayerHead" type="Node3D" parent="." unique_id=2069173180]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.968611, -0.292869)
 
-[node name="PlayerRecoil" type="Node3D" parent="PlayerHead"]
+[node name="PlayerRecoil" type="Node3D" parent="PlayerHead" unique_id=607658475]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.968611, 0.292869)
 
-[node name="PlayerCamera" type="Camera3D" parent="PlayerHead/PlayerRecoil"]
+[node name="PlayerCamera" type="Camera3D" parent="PlayerHead/PlayerRecoil" unique_id=1102550318]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96861, -0.159767)
 cull_mask = 524287
 
-[node name="AddYourOwnShader" type="MeshInstance3D" parent="PlayerHead/PlayerRecoil/PlayerCamera"]
+[node name="AddYourOwnShader" type="MeshInstance3D" parent="PlayerHead/PlayerRecoil/PlayerCamera" unique_id=1611836560]
 visible = false
 extra_cull_margin = 4096.0
 mesh = SubResource("PlaneMesh_3c6ve")
 
-[node name="RayCast3D" type="RayCast3D" parent="PlayerHead/PlayerRecoil"]
+[node name="RayCast3D" type="RayCast3D" parent="PlayerHead/PlayerRecoil" unique_id=338130960]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.968611, -0.292869)
 target_position = Vector3(0, 0, -4)
 collision_mask = 31
 
-[node name="PlayerHand" type="Marker3D" parent="PlayerHead/PlayerRecoil"]
+[node name="PlayerHand" type="Marker3D" parent="PlayerHead/PlayerRecoil" unique_id=2048894363]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.968611, -0.961648)
 
-[node name="ItemSpawn" type="Marker3D" parent="PlayerHead"]
+[node name="ItemSpawn" type="Marker3D" parent="PlayerHead" unique_id=1455597423]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.197413, -0.0797351)
 
-[node name="CollisionBodyCapsule" type="CollisionShape3D" parent="."]
+[node name="CollisionBodyCapsule" type="CollisionShape3D" parent="." unique_id=1999299369]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0386829, 0)
 shape = SubResource("1")
 
-[node name="WalkSounds" type="AudioStreamPlayer3D" parent="."]
+[node name="WalkSounds" type="AudioStreamPlayer3D" parent="." unique_id=421650203]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.951681, 0)
 max_distance = 12.0
 
-[node name="InteractSound" type="AudioStreamPlayer3D" parent="."]
+[node name="InteractSound" type="AudioStreamPlayer3D" parent="." unique_id=841922051]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.783644, 0)
 max_distance = 2.3
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-"": SubResource("AnimationLibrary_uiy40")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1405836329]
+libraries/ = SubResource("AnimationLibrary_uiy40")
